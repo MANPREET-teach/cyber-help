@@ -143,9 +143,9 @@ function getBotResponse(message) {
       case '/tools':
         return "🛠️ Available tools:\n- Hash Identifier\n- Port Scanner\n- Password Generator\n- Phishing Checker\n- Breach Scanner";
       case '/contact':
-        return "📞 Contact options:\n- Emergency: +1 (555) 237-8247\n- Email: support@cyberhelp.com\n- Live Chat: 24/7";
+        return "📞 Contact options:\n- Emergency:+91 9988286771\n- Email: support@cyberhelp.com\n- Live Chat: 24/7";
       case '/emergency':
-        return "🚨 EMERGENCY PROTOCOL:\n1. Call: +1 (555) 237-8247\n2. Disconnect from network\n3. Run emergency scan\n4. Wait for expert assistance";
+        return "🚨 EMERGENCY PROTOCOL:\n1. Call:+91 9988286771\n2. Disconnect from network\n3. Run emergency scan\n4. Wait for expert assistance";
       case '/scan':
         return "🔄 Running quick system scan...\n✓ Checking for malware\n✓ Analyzing processes\n✓ Checking network connections\n✓ Scan complete - No immediate threats detected (simulated)";
       case '/clear':
@@ -439,7 +439,7 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 
   document.getElementById('panicBtn').addEventListener('click', () => {
-    showToast('🔴 Emergency hotline: +1 (555) 237-8247', 'error');
+    showToast('🔴 Emergency hotline: +91 9988286771, 'error');
     addMessage('🚨 EMERGENCY: Please call our hotline immediately: +1 (555) 237-8247', 'system');
   });
 
